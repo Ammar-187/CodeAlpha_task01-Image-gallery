@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="Gallery.css">
+</head>
+<body>
+    <main>
+        <header>
+            <nav>
+                <a href="#">home |</a>
+                <a href="#">info |</a>
+                <a href="#">contact |</a>
+                <a href="#">more</a>
+                <hr>
+            </nav>
+            <h1 align="centre">Image Gallery</h1>
+        </header>
+        <hr>
+        <section>
+            <h1>Animal Kingdom </h1>
+            <div class="filter-buttons" style="font-size: larger;color:white;">select category:
+                <button data-filter="all" class="active">All</button>
+                <button data-filter="wild">Wild Animals</button>
+                <button data-filter="water">Water Animals</button>
+                <button data-filter="reptiles">Reptiles</button>
+                <button data-filter="insects">Insects</button>
+                <button data-filter="birds">Birds</button>
+            </div>
+            <hr>
+            <div class="ImageBox">
+                <img src="Images/lion.jpeg" alt="lion" data-category="wild">
+                <img src="Images/elephant.jpeg" alt="elephant" data-category="wild">
+                <img src="Images/butterfly.jpg" alt="butterfly" data-category="insects">
+                <img src="Images/flamingo.jpeg" alt="flamingo" data-category="birds">
+                <img src="Images/starfish.jpeg" alt="starfish" data-category="water">
+                <img src="Images/gorilla.jpg" alt="gorilla" data-category="wild">
+                <img src="Images/bee.jpeg" alt="bee" data-category="insects">
+                <img src="Images/deer.jpeg" alt="deer" data-category="wild">
+                <img src="Images/spider.jpeg" alt="spider" data-category="insects">
+                <img src="Images/parrot.jpeg" alt="parrot" data-category="birds">
+                <img src="Images/turtle.png" alt="turtle" data-category="reptiles">
+                <img src="Images/stingray.jpg" alt="stingray" data-category="water">
+                <img src="Images/bear.jpg" alt="bear" data-category="wild">
+                <img src="Images/ostrich.jpeg" alt="ostrich" data-category="birds">
+                <img src="Images/fox.jpeg" alt="fox" data-category="wild">
+                <img src="Images/crocodile.jpg" alt="crocodile" data-category="reptiles">
+                <img src="Images/crab.jpg" alt="crab" data-category="water">
+                <img src="Images/grashopper.jpg" alt="grashopper" data-category="insects">
+                <img src="Images/swan.jpg" alt="swan" data-category="birds">
+                <img src="Images/lizard.jpeg" alt="lizard" data-category="reptiles">
+                <img src="Images/shark.jpg" alt="shark" data-category="water">
+                <img src="Images/peacock.jpg" alt="peacock" data-category="birds">
+                <img src="Images/ant.jpg" alt="ant" data-category="insects">
+                <img src="Images/eagle.jpg" alt="eagle" data-category="birds">
+                <img src="Images/snake.jpeg" alt="snake" data-category="reptiles">
+                <img src="Images/owl.jpg" alt="owl" data-category="birds">
+                <img src="Images/ladybird.jpeg" alt="ladybird" data-category="insects">
+                <img src="Images/whale.jpg" alt="whale" data-category="water">
+                <img src="Images/penguin.jpeg" alt="penguin" data-category="birds">
+                <img src="Images/octopus.jpeg" alt="octopus" data-category="water">
+            </div>
+        </section>
+    </main>
+
+    <div id="image-modal" class="modal">
+        <span class="close-btn">&times;</span>
+        <div class="modal-content">
+            <img id="modal-image" src="" alt="Full-screen image">
+            <button id="prev-btn" class="nav-btn">&lt;</button>
+            <button id="next-btn" class="nav-btn">&gt;</button>
+            <button id="zoom-in-btn" class="zoom-btn">+</button>
+            <button id="zoom-out-btn" class="zoom-btn">-</button>
+        </div>
+    </div>
+    <script src="Gallery.js"></script>
+</body>
+</html>
